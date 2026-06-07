@@ -1,0 +1,7 @@
+Model,Accuracy,Log-Loss,AUC-OvR
+Logistic Regression,0.5241,0.9957,0.6398
+Logistic Regression (tuned),0.5227,0.996,0.6399
+XGBoost (tuned),0.5117,1.0024,0.637
+Random Forest (tuned),0.5062,1.0028,0.6397
+Poisson Model,0.5,1.0236,0.6394
+Random Forest (default),0.4924,1.0325,0.616
